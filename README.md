@@ -142,6 +142,7 @@ In the file produced by the `saveH5file` script, the main datasets and data type
 ```
 
 Here, `<SITE>` is the GNSS station code, `n` is the number of observations/epochs, and `m` is the number of columns used by the internal observation format. The station codes are also stored in `/information/sites`, allowing GVAT to automatically loop through all available stations in the HDF5 file.
+Due to the large size of the dataset, it is not included in this repository. Users interested in obtaining the data should contact me by email at pjmateus@ciencias.ulisboa.pt.
 
 ---
 
